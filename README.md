@@ -7,7 +7,7 @@
 ・・・・・・・・・・・・・・・・・・・・・・・・・
 
 
-　　　　　　　[𝓈trawpage](https://gunshxw.straw.page/)⠀⠀⊹⠀⠀[𝓅rns](https://pronouns.cc/@casndean) ⠀⊹ ⠀[𝒶ta](https://huggybear.atabook.org/)
+　　　　　　　[𝓈trawpage](https://gunshxw.straw.page/)⠀⠀⊹⠀⠀[𝓅rns](https://pronouns.cc/@gunshowireplay) ⠀⊹ ⠀[𝒶ta](https://huggybear.atabook.org/)
 
 
 ・・・・・・・・・・・・・・・・・・・・・・・・・
