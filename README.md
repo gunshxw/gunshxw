@@ -19,9 +19,9 @@
 <img align="left" width="200" src="https://github.com/user-attachments/assets/02d03e7d-99a8-4e9f-b640-826fb80708de">
 
 
-　　⫶☰　　　　[wewantwaffles](https://github.com/wewantwaffles) 　⸻　 $\texttt{\color{#9438A3} my best friend !}$ $\texttt{\color{#3949AB} /p}$
+　　⫶☰　　　　[𝐰𝐞𝐰𝐚𝐧𝐭𝐰𝐚𝐟𝐟𝐥𝐞𝐬](https://github.com/wewantwaffles) 　⸻　 $\texttt{\color{#9438A3} my best friend !}$ $\texttt{\color{#3949AB} /p}$
 
-　　🗁　　　　[rodydeku-pilled](https://github.com/rodydeku-pilled) 　⸻　 $\texttt{\color{#673AB7} my son / daughter !}$ $\texttt{\color{#3949AB} /p}$
+　　🗁　　　　[𝐩𝐞𝐚𝐫𝟏𝐞𝐭𝐭𝐞](https://github.com/pear1ette) 　⸻　 $\texttt{\color{#673AB7} my son / daughter !}$ $\texttt{\color{#3949AB} /p}$
 
 <img align="center" width="800" src="https://github.com/user-attachments/assets/b6282c3c-eee4-42e0-bd57-1f8dffa5fc45">
 
