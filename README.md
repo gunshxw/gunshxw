@@ -22,6 +22,8 @@
 
 　　🗁　　　　[𝐩𝐞𝐚𝐫𝟏𝐞𝐭𝐭𝐞](https://github.com/pear1ette) 　⸻　 $\texttt{\color{#673AB7} my son / daughter !}$ $\texttt{\color{#3949AB} /p}$
 
+　　⏻　　　　[𝐆𝐔𝐍𝐒𝐀𝐍𝐃𝐏𝐔𝐙𝐙𝐋𝐄𝐒](https://github.com/GUNSNPUZZLE5) 　⸻　 $\texttt{\color{#673AB7} close friend !}$ $\texttt{\color{#3949AB} /p}$
+
 <img align="center" width="800" src="https://github.com/user-attachments/assets/b6282c3c-eee4-42e0-bd57-1f8dffa5fc45">
 
 <img align="center" width="800" src="https://github.com/user-attachments/assets/b2f00ff2-d387-456d-b2c1-685adbff6342">
