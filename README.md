@@ -10,6 +10,14 @@
 　　　　　　　[𝓈trawpage](https://gunshxw.straw.page/)⠀⠀⊹⠀⠀[𝓅rns](https://pronouns.cc/@gunshowireplay) ⠀⊹ ⠀[𝒶ta](https://huggybear.atabook.org/)
 
 
+<img align="left" width="200" src="https://github.com/user-attachments/assets/02d03e7d-99a8-4e9f-b640-826fb80708de">
+
+
+[wewantwaffles](https://github.com/wewantwaffles) - $\texttt{\color{#ABB1C5FF} my best friend !}$ $\texttt{\color{#7E7F99FF} /p}$
+
+[rodydeku-pilled](https://github.com/rodydeku-pilled) - $\texttt{\color{#ABB1C5FF} my son / daughter !}$ $\texttt{\color{#7E7F99FF} /p}$
+
+
 ・・・・・・・・・・・・・・・・・・・・・・・・・
 
 <img width="1000" height="10" alt="tumblr_e7f7dd137b276099d83b5673ba5165c0_0435a875_1280" src="https://github.com/user-attachments/assets/6987ee62-ba71-454a-9ee2-e65630cb7713" />
