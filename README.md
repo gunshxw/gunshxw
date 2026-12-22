@@ -24,6 +24,8 @@
 
 　　⏻　　　　[𝐆𝐔𝐍𝐒𝐀𝐍𝐃𝐏𝐔𝐙𝐙𝐋𝐄𝐒](https://github.com/GUNSNPUZZLE5) 　⸻　 $\texttt{\color{#673AB7} close friend !}$ $\texttt{\color{#3949AB} /p}$
 
+　　ⓘ　　　　[𝐛𝐥𝐨𝐨𝐝𝐲𝐰𝐞𝐚𝐩𝐨𝐧𝐫𝐲](https://github.com/bloodyweaponry) 　⸻　 $\texttt{\color{#673AB7} the wpnz to my puzzles !}$
+  
 <img align="center" width="800" src="https://github.com/user-attachments/assets/b6282c3c-eee4-42e0-bd57-1f8dffa5fc45">
 
 <img align="center" width="800" src="https://github.com/user-attachments/assets/b2f00ff2-d387-456d-b2c1-685adbff6342">
