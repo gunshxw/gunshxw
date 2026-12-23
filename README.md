@@ -18,11 +18,11 @@
 <img align="left" width="200" src="https://github.com/user-attachments/assets/ba5f64f0-3ff1-4e12-8478-49c773b55a9e">
 
 
-　　⫶☰　　　　[𝐰𝐞𝐰𝐚𝐧𝐭𝐰𝐚𝐟𝐟𝐥𝐞𝐬](https://github.com/wewantwaffles) 　⸻　 $\texttt{\color{#3C3E61} my best friend !}$ $\texttt{\color{#E1DBCC} /p}$
+　　⫶☰　　　　[𝐰𝐞𝐰𝐚𝐧𝐭𝐰𝐚𝐟𝐟𝐥𝐞𝐬](https://github.com/wewantwaffles) 　⸻　 $\texttt{\color{#3C3E61} the pink thing to my puzzles !}$ $\texttt{\color{#E1DBCC} /p}$
 
-　　🗁　　　　[𝐩𝐞𝐚𝐫𝟏𝐞𝐭𝐭𝐞](https://github.com/pear1ette) 　⸻　 $\texttt{\color{#3C3E61} my son / daughter !}$ $\texttt{\color{#E1DBCC} /p}$
+　　🗁　　　　[𝐩𝐞𝐚𝐫𝟏𝐞𝐭𝐭𝐞](https://github.com/pear1ette) 　⸻　 $\texttt{\color{#3C3E61} the leggy to my puzzles !}$ $\texttt{\color{#E1DBCC} /p}$
 
-　　⏻　　　　[𝐆𝐔𝐍𝐒𝐀𝐍𝐃𝐏𝐔𝐙𝐙𝐋𝐄𝐒](https://github.com/GUNSNPUZZLE5) 　⸻　 $\texttt{\color{#3C3E61} close friend !}$ $\texttt{\color{#E1DBCC} /p}$
+　　⏻　　　　[𝐆𝐔𝐍𝐒𝐀𝐍𝐃𝐏𝐔𝐙𝐙𝐋𝐄𝐒](https://github.com/GUNSNPUZZLE5) 　⸻　 $\texttt{\color{#3C3E61} the toomp to my puzzles !}$ $\texttt{\color{#E1DBCC} /p}$
 
 　　ⓘ　　　　[𝐛𝐥𝐨𝐨𝐝𝐲𝐰𝐞𝐚𝐩𝐨𝐧𝐫𝐲](https://github.com/bloodyweaponry) 　⸻　 $\texttt{\color{#3C3E61} the wpnz to my puzzles !}$ $\texttt{\color{#E1DBCC} banner made by him <3}$
   
